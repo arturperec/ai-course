@@ -1,0 +1,1 @@
+{ "name": "AI course", "short_name": "AI course", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1f3fe0", "theme_color": "#1f3fe0", "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }] }
